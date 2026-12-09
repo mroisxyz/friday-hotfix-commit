@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = "fix: checkout 500 on empty cart; 5:07, prod green"
+ENTRY = "fix: checkout 500 on empty cart; bad flag rolled back, prod green at 5:07"
 
 
 def main() -> None:
